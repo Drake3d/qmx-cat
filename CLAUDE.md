@@ -1,6 +1,6 @@
 # QMX CAT
 
-Native macOS CAT control and waterfall app for the QRP Labs QMX. Read `HANDOFF.md` first: current state, open
+Native macOS CAT control and waterfall app for the QRP Labs QMX. Read `STATUS.md` first: current state, open
 problems and the hardware checklist. `README.md` has features and code layout.
 
 - C++17 core in `src/core`, `src/dsp`, `src/audio`; thin AppKit UI (Objective-C++, ARC) in `src/ui`.
