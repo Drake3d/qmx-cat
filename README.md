@@ -76,4 +76,7 @@ xcode      generated Xcode project (make-xcode-project.sh)
 
 ## Disclaimer
 An independent hobby project, not affiliated with or endorsed by QRP Labs. Use it at your own risk. You are
-responsible for operating within your licence and for what your station transmits.
+responsible for operating within your amateur radio licence and for what your station transmits.
+
+## Licence
+[MIT](LICENSE)
